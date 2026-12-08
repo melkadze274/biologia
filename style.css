@@ -381,6 +381,17 @@ a { color: inherit; text-decoration: none; }
   .nav a { min-width: 0; flex: 1; font-size: 9px; }
   .nav a span { display: none; }
   .hero { min-height: 520px; height: 72vh; }
+  .hero-history { background-position: 58% center; }
+  .hero-science { background-position: 62% center; }
+  .hero-danger { background-position: 54% center; }
+  .hero-prevention { background-position: 55% center; }
+  .hero-shade {
+    background:
+      linear-gradient(90deg, rgba(10, 25, 17, 0.86), rgba(10, 25, 17, 0.42));
+  }
+  .hero-science .hero-shade { background: linear-gradient(90deg, rgba(16, 28, 27, 0.92), rgba(16, 28, 27, 0.38)); }
+  .hero-danger .hero-shade { background: linear-gradient(90deg, rgba(41, 17, 15, 0.92), rgba(41, 17, 15, 0.38)); }
+  .hero-prevention .hero-shade { background: linear-gradient(90deg, rgba(30, 63, 46, 0.9), rgba(30, 63, 46, 0.34)); }
   .hero h1 { font-size: 48px; letter-spacing: -2px; }
   .hero-lead { font-size: 14px; }
   .scroll-cue { right: 20px; bottom: 18px; }
@@ -389,15 +400,30 @@ a { color: inherit; text-decoration: none; }
   .story-grid { gap: 34px; }
   .story-text h2, .science-copy h2, .brain-copy h2 { font-size: 38px; }
   .timeline-card { grid-template-columns: 1fr; }
-  .story-photo { height: 390px; }
-  .story-photo figcaption { right: 10px; bottom: 10px; }
+  .story-photo { height: auto; aspect-ratio: 4 / 5; }
+  .history-mosaic {
+    grid-template-columns: 1.12fr 0.88fr;
+    gap: 6px;
+    padding: 6px;
+  }
+  .history-mosaic-side { gap: 6px; }
+  .history-mosaic-main img { object-position: center; }
+  .history-mosaic-side img:first-child { object-position: center 20%; }
+  .history-mosaic-side img:last-child { object-position: center 48%; }
+  .story-photo figcaption {
+    right: 8px;
+    bottom: 8px;
+    width: min(180px, 58%);
+    padding: 12px;
+  }
   .quote-grid { grid-template-columns: 70px 1fr; gap: 18px; }
   .quote-index { width: 58px; height: 58px; }
   .formula-card { padding: 32px 20px; }
   .process { grid-template-columns: 1fr; }
   .process article, .process article:not(:first-child) { padding: 28px 0; border-right: 0; border-bottom: 1px solid var(--line); }
   .brain-section { padding: 72px 0; }
-  .brain-image { height: 340px; }
+  .brain-image { height: auto; aspect-ratio: 4 / 3; }
+  .brain-image img { object-position: center; }
   .damage-grid { grid-template-columns: 1fr; }
   .damage-card { padding: 28px; }
   .damage-banner { padding: 28px; }
@@ -405,7 +431,8 @@ a { color: inherit; text-decoration: none; }
   .symptoms { grid-template-columns: 1fr; }
   .symptoms ul { grid-template-columns: 1fr; }
   .prevention-grid { grid-template-columns: 1fr; }
-  .prevention-photo { height: 260px; }
+  .prevention-photo { height: auto; aspect-ratio: 16 / 10; }
+  .prevention-photo img { object-position: center; }
   .prevention-title { font-size: 34px; }
   .final-banner-grid { grid-template-columns: 1fr; }
   .page-footer-nav { min-height: 90px; padding: 0 16px; }
