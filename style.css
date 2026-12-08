@@ -375,6 +375,7 @@ a { color: inherit; text-decoration: none; }
 }
 
 @media (max-width: 640px) {
+  img { max-width: 100%; }
   .site-header { position: relative; align-items: center; padding: 8px 12px; }
   .brand-mark { width: 36px; height: 36px; }
   .nav { width: calc(100% - 46px); }
